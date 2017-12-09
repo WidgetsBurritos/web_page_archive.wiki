@@ -1,6 +1,7 @@
+_Before proceeding please install and configure web page archive per [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal)._
+
 ## Adding a New Capture Job
 
-- Install and enable module per [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal).
 - Navigate to `/admin/config/system/web-page-archive`.
 - Click `Add Archive` button.
 - Set options for your archive:
