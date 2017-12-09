@@ -1,0 +1,1 @@
+Continue on to [Setting Up a Capture Job &rarr;](Setting-Up-a-Capture-Job)
