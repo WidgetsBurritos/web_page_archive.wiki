@@ -1,4 +1,4 @@
-- Install and enable module per [Setting Up Web Page Archive Module on Drupal](Setting-Up-Web-Page-Archive-Module-on-Drupal).
+- Install and enable module per [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal).
 - Navigate to `/admin/config/system/web-page-archive`.
 - Click `Add Archive` button.
 - Set options for your archive:
