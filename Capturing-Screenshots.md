@@ -73,3 +73,22 @@ Web Page Archive makes use of [Puppeteer - Headless Chrome Node API](https://git
     - Navigate to `/admin/config/system/web-page-archive/settings`
     - Under `Screenshot Capture Utility Settings` set `phantomjs` path to the phantomjs binary on your system.
 
+***
+
+## Capture Utility Settings
+
+When configuring the screenshot capture utility you can set the following settings: 
+
+- `Browser`
+  - Chrome or PhantomJS
+- `Capture width (in pixels)`
+  - The width of your capture window.
+  - This is useful because you can setup multiple jobs to capture the same URLs at different breakpoints (i.e. desktop vs mobile vs tablet).
+- `Image type`
+  - `png` or `jpg`
+- `Browser background color`
+  - _(PhantomJS only)_
+  - PhantomJS renders the background color to transparent on capture. By setting a value here, you can force it to a solid color here. Defaults to white.
+- `Delay`
+  - How long to delay before capturing a screenshot. This is helpful if you need to wait for javascript or resources to load.
+  - For clarification, this is different than the timeout setting in the main capture utility settings. That timeout is for delays between network connections. This delay is how many milliseconds after a URL has been opened in the browser, do you wait to capture it. 
