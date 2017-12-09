@@ -33,3 +33,7 @@ Web Page Archive exposes the following permissions:
 
 1. `view web page archive results` - Allows users to view capture job results.
 2. `administer web page archive` - Allows users to add/edit/delete capture jobs and settings. This should only be granted to trusted users as it has security implications
+
+***
+
+Continue on to [Setting Up a Capture Job &rarr;](Setting-Up-a-Capture-Job)
