@@ -1,3 +1,7 @@
+_Before proceeding please install and configure web page archive per [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal)._
+
+***
+
 ## Configuring Cron for Automatic Runs
 
 If you wish to automatically run captures via cron, see [Configuring cron jobs using the cron command](https://www.drupal.org/docs/7/setting-up-cron-for-drupal/configuring-cron-jobs-using-the-cron-command) for more information on how to setup cron for your site.
