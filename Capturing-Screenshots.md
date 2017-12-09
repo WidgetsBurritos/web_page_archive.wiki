@@ -2,11 +2,15 @@ _Before proceeding please make sure you have completed these guides:_
   - _[Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal)_
   - _[Setting Up a Capture Job](Setting-Up-a-Capture-Job)_
 
+***
+
 ### Choosing Your Screenshot Capture Tool
 
 Web Page Archive currently supports screenshot capturing using either Headless Chrome/Chromium or PhantomJS.
 
-Headless Chrome is much better at rendering screenshots than PhantomJS, but is a bit more challenging to get installed depending on your hosting environment.
+Headless Chrome is much better at rendering modern CSS than PhantomJS, but is a bit more challenging to get installed depending on your hosting environment.
+
+***
 
 ### Installing Headless Chrome or Chromium
 
@@ -33,3 +37,39 @@ Web Page Archive makes use of [Puppeteer - Headless Chrome Node API](https://git
       Please note, there are security concerns around doing this, so make sure you read up on these issues before proceeding:
         - [Can't run puppeteer in centos7](https://github.com/GoogleChrome/puppeteer/issues/391)
         - [Does CentOS system can run puppeteer with sandbox anyway?](https://github.com/GoogleChrome/puppeteer/issues/560)
+
+***
+
+### Installing PhantomJS
+
+1. PhantomJS needs to be installed and accessible by the web server on the same machine as Drupal. 
+    - See [PhantomJS - Download](http://phantomjs.org/download.html) for recommendations on how to install phantom for your architecture.
+    - Alternatively you can let composer install phantomjs for you by doing the following:
+
+      1. Add the `jakoch/phantomjs-installer` to you project dependencies:
+
+          ```bash
+          composer require jakoch/phantomjs-installer
+          ```
+
+      2. Modify the scripts property in the root composer JSON object to install PhantomJS via the post-install-cmd and/or post-update-cmd events:
+
+          ```json
+          "scripts": {
+            "post-install-cmd": [
+              "PhantomInstaller\\Installer::installPhantomJS"
+            ],
+            "post-update-cmd": [
+              "PhantomInstaller\\Installer::installPhantomJS"
+            ]
+          }
+          ```
+
+          This will install phantomjs in the [composer vendor binary directory](https://getcomposer.org/doc/articles/vendor-binaries.md#vendor-binaries-and-the-vendor-bin-directory).
+
+       3. Run `composer update` to force the installer to run.
+
+2. Tell Drupal Where to Find PhantomJS.
+    - Navigate to `/admin/config/system/web-page-archive/settings`
+    - Under `Screenshot Capture Utility Settings` set `phantomjs` path to the phantomjs binary on your system.
+
