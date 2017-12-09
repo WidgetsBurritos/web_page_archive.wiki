@@ -34,7 +34,7 @@
 
 ## Configuring Capture Utilities
 
-- When editing a capture job you will see an option for capture utilities at the bottom of the page.
+- When editing a capture job you will see a section for capture utilities at the bottom of the page.
 - Use the dropdown under the `Capture Utility` section to specify which capture utility you want to use.
 - Click `Add` button.
 - Fill settings for the capture utility. See the following guides for more information:
