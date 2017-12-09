@@ -45,4 +45,4 @@
 
 ***
 
-- Continue to [Capturing Screenshots &rarr;](Capturing-Screenshots) or [Capturing HTML &rarr;](Capturing-HTML)
+Continue to [Capturing Screenshots](Capturing-Screenshots) or [Capturing HTML](Capturing-HTML) &rarr;
