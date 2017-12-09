@@ -11,3 +11,7 @@ The HTML capture utility captures raw HTML via simple HTTP GET requests.
 Eventually [support for Rendered DOM Capturing](https://www.drupal.org/project/web_page_archive/issues/2901557) will be added.
 
 There is nothing special to configure for the HTML capture utility at this point in time.
+
+***
+
+Continue to [Running Capture Jobs](Running-Capture-Jobs) &rarr;
