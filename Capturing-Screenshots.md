@@ -95,4 +95,4 @@ When configuring the screenshot capture utility you can set the following settin
 
 ***
 
-Continue to [Running a Capture Job](Running-a-Capture-Job) &rarr;
+Continue to [Running Capture Jobs](Running-Capture-Jobs) &rarr;
