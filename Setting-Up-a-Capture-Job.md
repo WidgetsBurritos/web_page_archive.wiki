@@ -1,0 +1,24 @@
+- Install and enable module per [Setting Up Web Page Archive Module on Drupal](Setting-Up-Web-Page-Archive-Module-on-Drupal).
+- Navigate to `/admin/config/system/web-page-archive`.
+- Click `Add Archive` button.
+- Set options for your archive:
+  - `Label`
+    - The name of your archive
+  - `Run capture job automatically`
+    - Indicates whether this should should be ran automatically
+  - `Crontab schedule (relative to PHP's default timezone)`
+    - Crontab-based schedule for running capture.
+  - `Timeout (ms)`
+    - Number of milliseconds to wait between captures (to avoid bombarding servers with connection requests).
+  - `URL Type`
+    - `None` - Desired capture utility doesn't require URLs for capturing.
+    - `URL` - Capture specified URLs.
+    - `Sitemap URL` - Capture all URLs references in an XML sitemap.
+  - `URLs to Capture`
+    - A list of URL(s) you wish to capture from if `URL` or `Sitemap URL` URL type was selected above.
+- Click `Create new archive` button.
+- Use the dropdown under the `Capture Utility` section to specify which capture utility you want to use.
+- Click `Add` button.
+- Fill out capture utility settings.
+- Click `Add capture utility`.
+- You can add additional capture utilities if you choose, but it is recommended to create separate config entities in these cases.
