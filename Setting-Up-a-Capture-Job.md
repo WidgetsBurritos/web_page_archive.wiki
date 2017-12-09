@@ -1,24 +1,40 @@
+## Adding a New Capture Job
+
 - Install and enable module per [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal).
 - Navigate to `/admin/config/system/web-page-archive`.
 - Click `Add Archive` button.
 - Set options for your archive:
   - `Label`
-    - The name of your archive
+    - The name of your archive.
   - `Run capture job automatically`
-    - Indicates whether this should should be ran automatically
+    - Indicates whether this should should be ran automatically.
   - `Crontab schedule (relative to PHP's default timezone)`
     - Crontab-based schedule for running capture.
+    - The field is only displayed if `Run capture job automatically` is set to "Yes".
+    - See [crontab.guru](https://crontab.guru/) if you need help with crontabs.
   - `Timeout (ms)`
-    - Number of milliseconds to wait between captures (to avoid bombarding servers with connection requests).
-  - `URL Type`
-    - `None` - Desired capture utility doesn't require URLs for capturing.
-    - `URL` - Capture specified URLs.
-    - `Sitemap URL` - Capture all URLs references in an XML sitemap.
+    - Number of milliseconds to wait between captures.
+    - This helps avoid bombarding servers with repetitive connection requests.
+  - `Capture Type`
+    - `URL`
+      - Capture specified URLs.
+    - `Sitemap URL`
+      - Capture all URLs references in an XML sitemap.
+  - `Honor robots.txt restrictions`
+    - Whether or not you wish to respect `robots.txt` restrictions.
+    - This is highly recommended, especially if you're crawling sites other than your own.
+  - `Browser user agent`
+    - Which user agent you wish to use when making connections.
   - `URLs to Capture`
-    - A list of URL(s) you wish to capture from if `URL` or `Sitemap URL` URL type was selected above.
+    - A list of URL(s) or Sitemap URL(s) you wish to capture from.
 - Click `Create new archive` button.
+- Upon creation this will redirect you to the edit page for the capture job.
+
+## Configuring Capture Utilities
+
+- When editing a capture job you will see an option for capture utilities at the bottom of the page.
 - Use the dropdown under the `Capture Utility` section to specify which capture utility you want to use.
 - Click `Add` button.
-- Fill out capture utility settings.
+- Fill out capture utility settings. 
 - Click `Add capture utility`.
 - You can add additional capture utilities if you choose, but it is recommended to create separate config entities in these cases.
