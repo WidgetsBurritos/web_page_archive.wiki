@@ -8,7 +8,7 @@ _Before proceeding please make sure you have completed these guides:_
 
 If you wish to automatically run captures via cron, see [Configuring cron jobs using the cron command](https://www.drupal.org/docs/7/setting-up-cron-for-drupal/configuring-cron-jobs-using-the-cron-command) for more information on how to setup cron for your site.
 
-To provide the most accurate timing it is recommended to set your system cron settings to run on `* * * * *` (i.e. every minute). This will allow for the most accurate scheduling of capture jobs.
+To provide the most accurate timing it is recommended to set your Drupal system cron settings to run on `* * * * *` (i.e. every minute). This will allow for the most accurate scheduling of capture jobs.
 
 See [crontab.guru](https://crontab.guru) if you need help with crontabs.
 
