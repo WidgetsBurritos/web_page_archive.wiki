@@ -35,6 +35,8 @@
 - When editing a capture job you will see an option for capture utilities at the bottom of the page.
 - Use the dropdown under the `Capture Utility` section to specify which capture utility you want to use.
 - Click `Add` button.
-- Fill out capture utility settings. 
+- Fill settings for the capture utility. See the following guides for more information:
+  - [Capturing Screenshots](Capturing-Screenshots)
+  - [Capturing HTML](Capturing-HTML)
 - Click `Add capture utility`.
-- You can add additional capture utilities if you choose, but it is recommended to create separate config entities in these cases.
+- You can add additional capture utilities if you choose, but it is recommended to create separate config entities in most cases.
