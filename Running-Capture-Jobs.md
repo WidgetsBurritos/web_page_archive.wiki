@@ -1,4 +1,6 @@
-_Before proceeding please install and configure web page archive per [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal)._
+_Before proceeding please make sure you have completed these guides:_
+  - _[Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal)_
+  - _[Setting Up a Capture Job](Setting-Up-a-Capture-Job)_
 
 ***
 
