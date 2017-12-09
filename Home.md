@@ -4,6 +4,6 @@ Please see the following support documents:
 * [Installing Web Page Archive Module](#)
 * [Capturing Screenshots](#)
   * [Installing Headless Chrome/Chromium](#)
-  * [Installing PhantomJS Screenshot Captures](#)
+  * [Installing PhantomJS](#)
 * [Capturing HTML](#)
 * [Building a Capture Utility](#)
