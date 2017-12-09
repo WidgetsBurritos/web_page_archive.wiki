@@ -30,6 +30,8 @@
 - Click `Create new archive` button.
 - Upon creation this will redirect you to the edit page for the capture job.
 
+***
+
 ## Configuring Capture Utilities
 
 - When editing a capture job you will see an option for capture utilities at the bottom of the page.
@@ -40,3 +42,7 @@
   - [Capturing HTML](Capturing-HTML)
 - Click `Add capture utility`.
 - You can add additional capture utilities if you choose, but it is recommended to create separate config entities in most cases.
+
+***
+
+- Continue to [Capturing Screenshots &rarr;](Capturing-Screenshots) or [Capturing HTML &rarr;](Capturing-HTML)
