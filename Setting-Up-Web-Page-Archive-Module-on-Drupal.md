@@ -27,7 +27,7 @@ You can use web page archive to capture screenshots of URLs. You have two option
 
 ***
 
-## Configuring Permissions
+## User Permissions
 
 Web Page Archive exposes the following permissions: 
 
