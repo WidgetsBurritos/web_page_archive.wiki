@@ -50,3 +50,7 @@ drush web-page-archive-capture wpa_entity_id wpa_entity_id_2 wpa_entity_id_3
 # or
 drush wpa-c wpa_entity_id wpa_entity_id_2 wpa_entity_id_3
 ```
+
+***
+
+Continue to [Viewing Capture Job Results](Viewing-Capture-Job-Results) &rarr;
