@@ -92,3 +92,7 @@ When configuring the screenshot capture utility you can set the following settin
 - `Delay`
   - How long to delay before capturing a screenshot. This is helpful if you need to wait for javascript or resources to load.
   - For clarification, this is different than the timeout setting in the main capture utility settings. That timeout is for delays between network connections. This delay is how many milliseconds after a URL has been opened in the browser, do you wait to capture it. 
+
+***
+
+Continue to [Running a Capture Job](Running-a-Capture-Job) &rarr;
