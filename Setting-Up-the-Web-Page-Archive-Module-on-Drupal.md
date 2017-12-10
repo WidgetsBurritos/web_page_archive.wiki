@@ -22,7 +22,7 @@ If you wish to use web page archive to capture raw HTML or URLs, there are no ad
 
 You can use web page archive to capture screenshots of URLs. You have two browser options. Please see the following guides for getting each setup: 
 
-1. [Installing-Headless-Chrome-or-Chromium](Installing-Headless-Chrome-or-Chromium)
+1. [Installing Headless Chrome or Chromium](Installing-Headless-Chrome-or-Chromium)
 2. [Installing PhantomJS](Installing-PhantomJS)
 
 ***
