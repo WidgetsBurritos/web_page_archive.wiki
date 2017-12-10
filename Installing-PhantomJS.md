@@ -1,3 +1,7 @@
+_Before proceeding please install and configure web page archive per [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal)._
+
+***
+
 Web Page Archive can use PhantomJS to capture screenshots of URLs. To do so:
 
 1. PhantomJS needs to be installed and executable by the web server on the same machine as Drupal. 
