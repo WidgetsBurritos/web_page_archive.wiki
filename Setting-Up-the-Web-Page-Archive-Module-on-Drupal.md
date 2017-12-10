@@ -20,10 +20,10 @@ If you wish to use web page archive to capture raw HTML or URLs, there are no ad
 
 #### Installing the Screenshot Capture Utility
 
-You can use web page archive to capture screenshots of URLs. You have two options. Please see the following guides for getting it setup: 
+You can use web page archive to capture screenshots of URLs. You have two browser options. Please see the following guides for getting each setup: 
 
-1. [Installing Headless Chrome in Web Page Archive](#)
-2. [Installing PhantomJS in Web Page Archive](#)
+1. [Installing-Headless-Chrome-or-Chromium](Installing-Headless-Chrome-or-Chromium)
+2. [Installing PhantomJS](Installing-PhantomJS)
 
 ***
 
