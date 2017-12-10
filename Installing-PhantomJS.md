@@ -1,6 +1,6 @@
 Web Page Archive can use PhantomJS to capture screenshots of URLs. To do so:
 
-1. PhantomJS needs to be installed and accessible by the web server on the same machine as Drupal. 
+1. PhantomJS needs to be installed and executable by the web server on the same machine as Drupal. 
     - See [PhantomJS - Download](http://phantomjs.org/download.html) for recommendations on how to install phantom for your architecture.
     - Alternatively you can let composer install phantomjs for you by doing the following:
 
