@@ -2,6 +2,8 @@ The Web Page Archive module allows you to use [Drupal](https://www.drupal.org) t
 
 Please see the following support documents:
 * [Setting Up the Web Page Archive Module on Drupal](Setting-Up-the-Web-Page-Archive-Module-on-Drupal)
+  * [Installing Headless Chrome or Chromium](Installing-Headless-Chrome-or-Chromium)
+  * [Installing PhantomJS](Installing-PhantomJS)
 * [Setting Up a Capture Job](Setting-Up-a-Capture-Job)
   * [Capturing Screenshots](Capturing-Screenshots)
   * [Capturing HTML](Capturing-HTML)
