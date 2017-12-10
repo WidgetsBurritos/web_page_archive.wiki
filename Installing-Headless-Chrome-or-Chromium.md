@@ -1,6 +1,6 @@
 Web Page Archive makes use of [Puppeteer - Headless Chrome Node API](https://github.com/GoogleChrome/puppeteer) for interacting with Chrome. Given that it is a Node API, a bit of configuring needs to happen for Drupal to use it:
 
-1. _Node 7.6.0+_ and _npm 4.1.2+_ need to be installed and accessible by the web server on the same machine as Drupal. 
+1. _Node 7.6.0+_ and _npm 4.1.2+_ need to be installed and executable by the web server on the same machine as Drupal. 
     - Visit [nodejs.org Downloads](https://nodejs.org/en/download/) for recommendations on how to install node.js for your architecture.
 
 2. Chrome dependencies should be installed on your system.
