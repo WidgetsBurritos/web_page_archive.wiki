@@ -8,7 +8,9 @@ _Before proceeding please make sure you have completed these guides:_
 
 Web Page Archive currently supports screenshot capturing using either Headless Chrome/Chromium or PhantomJS.
 
-Headless Chrome is much better at rendering modern CSS than PhantomJS, but is a bit more challenging to get installed depending on your hosting environment.
+Headless Chrome is much better at rendering modern CSS than PhantomJS, but is a bit more challenging to get installed depending on your hosting environment. 
+
+See the following guides for help installing each browser:
 
 - [Installing Headless Chrome or Chromium](Installing-Headless-Chrome-or-Chromium)
 - [Installing PhantomJS](Installing-PhantomJS)
