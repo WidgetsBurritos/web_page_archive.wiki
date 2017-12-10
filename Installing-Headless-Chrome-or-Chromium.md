@@ -21,3 +21,7 @@ Web Page Archive makes use of [Puppeteer - Headless Chrome Node API](https://git
       Please note, there are security concerns around doing this, so make sure you read up on these issues before proceeding:
         - [Can't run puppeteer in centos7](https://github.com/GoogleChrome/puppeteer/issues/391)
         - [Does CentOS system can run puppeteer with sandbox anyway?](https://github.com/GoogleChrome/puppeteer/issues/560)
+
+***
+
+Continue on to [Setting Up a Capture Job &rarr;](Setting-Up-a-Capture-Job)
