@@ -30,3 +30,7 @@ Web Page Archive can use PhantomJS to capture screenshots of URLs. To do so:
 2. Tell Drupal Where to Find PhantomJS.
     - Navigate to `/admin/config/system/web-page-archive/settings`
     - Under `Screenshot Capture Utility Settings` set `phantomjs` path to the phantomjs binary on your system.
+
+***
+
+Continue on to [Setting Up a Capture Job &rarr;](Setting-Up-a-Capture-Job)
